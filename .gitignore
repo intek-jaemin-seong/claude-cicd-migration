@@ -1,0 +1,38 @@
+# Cloned source repositories (use github/REPOS.md to clone)
+github/*/
+!github/REPOS.md
+
+# Environment / Secrets
+.env
+.env.*
+*.env
+config.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Build artifacts
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.exe
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# CppCheck
+cppcheck-build-dir/

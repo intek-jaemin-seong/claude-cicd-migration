@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /d/work/code/cicd-idea -type d -name *vision* -o -type d -name *host* -o -type d -name *340hx* -o -type d -name *500*)",
+      "Bash(grep -E \"\\\\.py$\")",
+      "Bash(grep -E \"main\\\\.py|\\\\.py$\")",
+      "Bash(mkdir -p D:/work/code/cicd-idea/.claude/agents)",
+      "Bash(mkdir -p D:/work/code/cicd-idea/.claude/skills/onboard-repo)",
+      "Bash(mkdir -p D:/work/code/cicd-idea/.claude/skills/generate-config)",
+      "Bash(mkdir -p D:/work/code/cicd-idea/.claude/skills/validate-registry)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:api.github.com)"
+    ]
+  }
+}
